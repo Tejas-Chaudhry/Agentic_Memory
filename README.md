@@ -7,31 +7,6 @@ This repository demonstrates building intelligent memory-enabled chatbots using 
 Simple code that does gives long-term, cross-session, user-scoped, attributes-tagged memory to LLMs.
 
 
-> **📺 Watch the Full video for free**  
-> **[How to build your own long-term Agentic Memory System for LLMs | Mem0 from scratch in DSPy](https://youtu.be/n4GPdsQnHqc)**  
-
-## Support
-
-If you find this content helpful, please consider supporting my work on Patreon. Your support helps me create more in-depth tutorials and content. My Patreon hosts all the code, projects, slides, write-ups I have ever made on my YouTube channel. 
-
-[<img src="https://c5.patreon.com/external/logo/become_a_patron_button.png" alt="Become a Patron!" width="200">](https://www.patreon.com/NeuralBreakdownwithAVB)
-
-
-## Relevant external links
-
-The architecture is inspired heavily by Mem0. Here are some links to get started with Mem0.
-
-- Check out Mem0 here: https://t.co/h3U8W1Lr5u
-- Mem0 Github - https://mem0.dev/github/avb
-- Get Mem0 API Key - https://t.co/lmFqnI5CkV
-- Mem0 Paper: https://arxiv.org/abs/2504.19413
-
-I also used QDrant as my vector database, and DSPy to generate structured outputs and do tool-calls.
-
-- QDrant: https://qdrant.tech/
-- Self hosting Qdrant: https://qdrant.tech/documentation/quickstart/
-- DSPy: https://dspy.ai/
-
 ## Features
 
 - **Persistent Memory**: Store and retrieve user-specific memories using vector similarity search
